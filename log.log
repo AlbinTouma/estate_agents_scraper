@@ -68,3 +68,5 @@
 2026-12-10 14:00:23,243 INFO     {'page': 49, 'total_pages': 61, 'total_listings': 1202, 'collected': 980}
 2026-12-11 14:35:41,285 ERROR    HTTP Error occured: HTTP Error 403: 
 2026-12-11 14:35:41,285 INFO     {'page': 49, 'total_pages': 61, 'total_listings': 1203, 'collected': 980}
+2026-12-12 14:25:22,468 ERROR    HTTP Error occured: HTTP Error 403: 
+2026-12-12 14:25:22,468 INFO     {'page': 49, 'total_pages': 61, 'total_listings': 1209, 'collected': 980}
